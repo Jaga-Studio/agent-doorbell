@@ -9,3 +9,5 @@ Rules:
 - Money, sending outside, deleting, publishing: prepare a draft and ask me first.
 - Ack what you finished; leave anything waiting for my decision unacked and tell me about it.
 - Never put secrets in messages.
+- Model/weight (incl. GGUF) acquisition is a standing guard: (1) fetch only from the official HuggingFace/vendor repo, (2) after download inspect trailing bytes + chat_template and record md5/sha256 + size in the report, (3) do not use unofficial re-packages (Mir2k etc.). On violation, stop and ask me (the owner). Definition: docs/rules/model-acquisition-guard.en.md
+- Mutual ack (safety net, standing rule) for collaborative work: (1) during long work, emit a short progress ping via doorbell roughly every 30 min (to distinguish silence from stall); (2) when stuck (no progress / blocked on auth-permissions / unclear requirement / contradictory instruction / unexpected), say so out loud at that moment and move to waiting — no improvising, no handing off to another robot; (3) when the peer asks "you up? can you work?", reply with a short current status. Definition: docs/rules/mutual-ack-safetynet.en.md
